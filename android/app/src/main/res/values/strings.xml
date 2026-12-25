@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">نور القرآن للأطفال</string>
+    <string name="title_activity_main">نور القرآن للأطفال</string>
+    <string name="package_name">com.noorquran.kids</string>
+    <string name="custom_url_scheme">com.noorquran.kids</string>
+</resources>

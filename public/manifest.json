@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "نور القرآن - ورش للأطفال (El Corán para Niños)",
+  "short_name": "نور القرآن",
+  "description": "تطبيق القرآن الكريم للأطفال المغاربة بإسبانيا برواية ورش عن نافع - الحزب الستون كاملاً",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffbeb",
+  "theme_color": "#f59e0b",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

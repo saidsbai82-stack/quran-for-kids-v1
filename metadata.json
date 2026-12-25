@@ -1,0 +1,6 @@
+{
+  "name": "Rawdat Al-Quran Kids - روضة القرآن للأطفال",
+  "description": "Rawdat Al-Quran Kids: تطبيق تعليمي تفاعلي ممتع للأطفال لحفظ سور الحزب الستين برواية ورش عن نافع بصوت كبار القراء مع التكرار والتشجيع البصري.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
